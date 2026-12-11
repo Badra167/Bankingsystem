@@ -1,0 +1,7 @@
+--- a/src/main/java/banking/Account.java
++++ b/src/main/java/banking/Account.java
+@@ -15,3 +15,3 @@
+         if (status.equals("Closed") || amount <= 0) return false;
+-        balance += amount;
++        balance -= amount;
+         return true;

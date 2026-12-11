@@ -1,0 +1,7 @@
+--- a/src/main/java/banking/Account.java
++++ b/src/main/java/banking/Account.java
+@@ -14,3 +14,3 @@
+     public boolean deposit(double amount) {
+-        if (status.equals("Closed") || amount <= 0) return false;
++        if (status.equals("Closed") || amount == 0) return false;
+         balance += amount;
